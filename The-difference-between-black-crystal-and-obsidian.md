@@ -1,9 +1,5 @@
 Welcome to the crystal-willingwater wiki!
 
-
-
-The difference between black crystal and obsidian
-
 www.willingwater.com
 
 
